@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Victor | Desenvolvedor de Software</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">JV.</div>
+            <nav>
+                <a href="#about" class="nav-link active" data-section="about">Sobre</a>
+                <a href="#experience" class="nav-link" data-section="experience">Experiência</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projetos</a>
+            </nav>
+            <div class="controls">
+                <button id="theme-switcher" aria-label="Mudar tema"><i data-feather="sun"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="content-section active">
+            <div class="hero-text">
+                <h1>João Victor de Souza Lima Silva</h1>
+                <h2><span id="typing-effect"></span><span class="cursor">&nbsp;</span></h2>
+                <p class="summary">
+                    Profissional dedicado e proativo com sólida formação em Programação Full Stack, 
+                    buscando aplicar uma combinação única de habilidades técnicas e interpessoais 
+                    para criar soluções de software eficientes e de alta qualidade.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://www.linkedin.com/in/joão-victor-devfs" target="_blank" rel="noopener noreferrer" class="button primary"><i data-feather="linkedin"></i> LinkedIn</a>
+                    <button id="open-download-modal-btn" class="button secondary"><i data-feather="download"></i> Download CV</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="content-section">
+            <h3>Experiência Profissional</h3>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h4>Instrutor de Programação da modalidade Flex</h4>
+                        <h5>Infinity School | Set 2025 - Presente</h5>
+                        <p>Ministração de aulas personalizadas com foco em programação Full-Stack e gerenciamento do aprendizado de múltiplos alunos.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h4>Monitor de Programação Full-Stack</h4>
+                        <h5>Infinity School | Mai 2025 - Set 2025</h5>
+                        <p>Monitoramento de turmas, oferecendo suporte pedagógico e auxílio direto aos alunos na superação de desafios técnicos.</p>
+                    </div>
+                </div>
+                 <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h4>Vendedor de Loja</h4>
+                        <h5>Comfort Scrubs | Mar 2022-Jan 2025</h5>
+                        <p>Realização de atendimento ao cliente, garantindo satisfação e efetivação de estratégias de vendas para alcance de metas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h3>Meus Projetos</h3>
+            <div class="construction-placeholder">
+                <i data-feather="hard-drive" class="construction-icon"></i>
+                <h4>Em Construção</h4>
+                <p>Estou preparando novos projetos incríveis. Volte em breve!</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="download-modal" class="modal-overlay">
+        <div class="modal-content card">
+            <button id="close-download-modal-btn" class="close-button"><i data-feather="x"></i></button>
+            <h3>Escolha o Idioma</h3>
+            <p>Selecione a versão do currículo que você deseja baixar.</p>
+            <div class="modal-buttons">
+                <a href="assets/CV-Joao-Victor-PT.pdf" download class="button primary">
+                    <i data-feather="file-text"></i> Português (PDF)
+                </a>
+                <a href="assets/CV-Joao-Victor-EN.pdf" download class="button secondary">
+                    <i data-feather="file-text"></i> Inglês (PDF)
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
